@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Gửi lời nhắn, đăng ký giỏ quà đặc sản hoặc chọn một khung giờ Food Tour cùng Hương Vị Ba Miền.">
+  <meta name="theme-color" content="#FAF7F2">
+  <title>Liên hệ & Đăng ký | Hương Vị Ba Miền</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body data-page="contact" class="page-contact">
+  <a class="skip-link" href="#main-content">Bỏ qua điều hướng</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Hương Vị Ba Miền — về trang chủ"><span class="brand-main">HƯƠNG VỊ</span><span class="brand-sub">BA MIỀN</span></a>
+      <button class="menu-toggle" type="button" aria-label="Mở menu điều hướng" aria-controls="site-nav" aria-expanded="false"><span></span><span></span><span></span></button>
+      <nav class="site-nav" id="site-nav" aria-label="Điều hướng chính">
+        <a href="index.html" data-nav-page="home">Trang chủ</a>
+        <a href="about.html" data-nav-page="about">Về nhóm</a>
+        <a href="detail.html" data-nav-page="detail">Chuyên đề</a>
+        <a href="shop.html" data-nav-page="shop">Đặc sản &amp; Tour</a>
+        <a href="contact.html" data-nav-page="contact" class="active" aria-current="page">Liên hệ</a>
+      </nav>
+      <button class="cart-trigger" type="button" data-cart-toggle aria-label="Mở giỏ quà"><span class="cart-trigger-label">Giỏ quà</span><span class="cart-count" data-cart-count aria-hidden="true">0</span></button>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="container"><nav class="breadcrumb" aria-label="Đường dẫn trang"><a href="index.html">Trang chủ</a><span aria-hidden="true">/</span><span aria-current="page">Liên hệ & Đăng ký</span></nav></div>
+
+    <section class="page-intro contact-intro container" aria-labelledby="contact-heading">
+      <div class="grid-12">
+        <div class="contact-intro__copy"><p class="eyebrow">Kết nối · Đăng ký</p><h1 id="contact-heading">Hãy kể chúng mình nghe điều bạn đang tìm kiếm.</h1></div>
+        <p class="contact-intro__aside">Một hộp quà, một khung giờ khám phá hay đơn giản là lời nhắn về món ăn bạn yêu thích. Hãy điền biểu mẫu để xem phiếu xác nhận đăng ký ngay trên trình duyệt.</p>
+      </div>
+    </section>
+
+    <section class="contact-section section-space" aria-labelledby="form-heading">
+      <div class="container contact-layout">
+        <div class="contact-information">
+          <p class="eyebrow">Lời nhắn của bạn</p>
+          <h2>Chọn điều bạn quan tâm</h2>
+          <p>Biểu mẫu sẽ nhận sẵn gói quà, khung giờ tour hoặc các sản phẩm trong giỏ từ trang Cửa hàng. Bạn vẫn có thể đổi lựa chọn trước khi xác nhận.</p>
+          <ul class="contact-steps">
+            <li><span>01</span><div><strong>Chọn nhu cầu</strong><p>Đặc sản, Food Tour hoặc quà doanh nghiệp.</p></div></li>
+            <li><span>02</span><div><strong>Điền thông tin</strong><p>Cho nhóm biết cách xưng hô và thời điểm bạn mong muốn.</p></div></li>
+            <li><span>03</span><div><strong>Đọc lại phiếu</strong><p>Kiểm tra thông tin trong cửa sổ xác nhận.</p></div></li>
+          </ul>
+          <p class="form-disclaimer">Đây là biểu mẫu mô phỏng của đồ án. Phiếu xác nhận hiển thị trong trình duyệt và không tạo đơn hàng hoặc lịch hẹn thực tế.</p>
+        </div>
+
+        <div class="contact-form-column">
+          <div class="form-heading"><p class="eyebrow">Biểu mẫu</p><h2 id="form-heading">Đăng ký trải nghiệm</h2><p>Các trường có dấu <span aria-hidden="true">*</span> là bắt buộc.</p></div>
+          <form id="contact-form" novalidate>
+            <fieldset class="request-fieldset">
+              <legend>Loại nhu cầu <span aria-hidden="true">*</span></legend>
+              <div class="radio-options">
+                <label><input type="radio" name="requestType" value="product" checked><span>Đặt mua đặc sản</span></label>
+                <label><input type="radio" name="requestType" value="tour"><span>Đăng ký Food Tour</span></label>
+                <label><input type="radio" name="requestType" value="corporate"><span>Đặt quà doanh nghiệp</span></label>
+              </div>
+              <span class="field-error" data-error-for="requestType" aria-live="polite"></span>
+            </fieldset>
+
+            <div class="form-row">
+              <div class="form-field"><label for="full-name">Họ và tên <span aria-hidden="true">*</span></label><input id="full-name" name="fullName" type="text" autocomplete="name" required aria-describedby="full-name-error"><span class="field-error" id="full-name-error" data-error-for="fullName" aria-live="polite"></span></div>
+              <div class="form-field"><label for="phone">Số điện thoại <span aria-hidden="true">*</span></label><input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required aria-describedby="phone-error"><span class="field-error" id="phone-error" data-error-for="phone" aria-live="polite"></span></div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-field"><label for="email">Email <span aria-hidden="true">*</span></label><input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-error"><span class="field-error" id="email-error" data-error-for="email" aria-live="polite"></span></div>
+              <div class="form-field"><label for="preferred-date">Ngày nhận hàng / ngày đi tour <span aria-hidden="true">*</span></label><input id="preferred-date" name="preferredDate" type="date" required aria-describedby="date-error"><span class="field-error" id="date-error" data-error-for="preferredDate" aria-live="polite"></span></div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-field"><label for="party-size">Số lượng phần / số khách <span aria-hidden="true">*</span></label><input id="party-size" name="partySize" type="number" min="1" max="100" value="1" required aria-describedby="party-size-error"><span class="field-error" id="party-size-error" data-error-for="partySize" aria-live="polite"></span></div>
+              <div class="form-field" data-package-field><label for="package-select">Gói combo</label><select id="package-select" name="package"><option value="">Chọn gói nếu muốn</option><option value="tinh-hoa-bac-bo">HV-01 · Tinh Hoa Bắc Bộ</option><option value="dam-da-mien-trung">HV-02 · Đậm Đà Miền Trung</option><option value="hao-sang-phuong-nam">HV-03 · Hào Sảng Phương Nam</option></select><span class="field-error" data-error-for="package" aria-live="polite"></span></div>
+              <div class="form-field" data-tour-field hidden><label for="tour-select">Khung giờ Food Tour <span aria-hidden="true">*</span></label><select id="tour-select" name="tour"><option value="">Chọn khung giờ</option><option value="0730">07:30 · Bắt đầu bằng bữa sáng</option><option value="1000">10:00 · Chuyện trà và thức quà</option><option value="1430">14:30 · Chạm tay vào nghề thủ công</option><option value="1830">18:30 · Nhịp sống phố ẩm thực</option></select><span class="field-error" data-error-for="tour" aria-live="polite"></span></div>
+            </div>
+
+            <div class="cart-summary" id="cart-summary" hidden aria-live="polite"></div>
+
+            <fieldset class="extras-fieldset">
+              <legend>Tùy chọn thêm</legend>
+              <div class="checkbox-options">
+                <label><input type="checkbox" name="woodBox" value="yes"><span>Đóng gói hộp gỗ</span></label>
+                <label><input type="checkbox" name="handwrittenCard" value="yes"><span>Viết thiệp tay</span></label>
+                <label><input type="checkbox" name="allergyNotice" value="yes"><span>Có lưu ý dị ứng thực phẩm</span></label>
+              </div>
+            </fieldset>
+
+            <div class="form-field"><label for="message">Địa chỉ giao hàng / ghi chú chi tiết</label><textarea id="message" name="message" rows="5" placeholder="Ghi địa chỉ, lời nhắn trên thiệp hoặc thông tin dị ứng để chúng mình biết thêm."></textarea><span class="field-error" data-error-for="message" aria-live="polite"></span></div>
+
+            <div class="form-actions"><button class="button" type="submit">Xem phiếu xác nhận</button><p>Thông tin chỉ được dùng để hiển thị phiếu xác nhận trong bản demo này.</p></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="map-section section-space" aria-labelledby="map-heading">
+      <div class="container">
+        <div class="section-heading section-heading--split"><div><p class="eyebrow">Ba điểm đến minh họa</p><h2 id="map-heading">Nhìn trên bản đồ</h2></div><p>Chọn một thành phố để xem vị trí gợi ý trên Google Maps. Các địa điểm dưới đây được dùng để minh họa chức năng bản đồ cho đồ án.</p></div>
+        <div class="branch-switcher" role="group" aria-label="Chọn thành phố trên bản đồ">
+          <button type="button" class="branch-button is-active" data-branch="hanoi" data-address="Hồ Hoàn Kiếm, Hà Nội" data-map-src="https://www.google.com/maps?q=Hoan+Kiem+Lake,+Hanoi&output=embed" aria-pressed="true">Hà Nội</button>
+          <button type="button" class="branch-button" data-branch="hue" data-address="Đại Nội Huế, Huế" data-map-src="https://www.google.com/maps?q=Hue+Imperial+City,+Hue&output=embed" aria-pressed="false">Huế</button>
+          <button type="button" class="branch-button" data-branch="saigon" data-address="Chợ Bến Thành, TP. Hồ Chí Minh" data-map-src="https://www.google.com/maps?q=Ben+Thanh+Market,+Ho+Chi+Minh+City&output=embed" aria-pressed="false">TP. Hồ Chí Minh</button>
+        </div>
+        <p class="branch-address" data-branch-address aria-live="polite">Địa điểm minh họa: Hồ Hoàn Kiếm, Hà Nội</p>
+        <iframe id="branch-map" title="Bản đồ địa điểm minh họa tại Hà Nội" src="https://www.google.com/maps?q=Hoan+Kiem+Lake,+Hanoi&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="confirmation-modal" id="confirmation-modal" aria-labelledby="confirmation-heading">
+    <div class="confirmation-modal__inner"><p class="eyebrow">Kiểm tra lần cuối</p><h2 id="confirmation-heading">Phiếu xác nhận đăng ký</h2><div data-confirmation-body></div><p class="form-disclaimer">Xác nhận này chỉ lưu trạng thái trong trình duyệt cho bài demo; không gửi thông tin tới máy chủ.</p><div class="confirmation-modal__actions"><button type="button" class="button button--outline" data-confirmation-close>Chỉnh sửa thông tin</button><button type="button" class="button" data-confirmation-confirm>Chốt đăng ký demo</button></div></div>
+  </dialog>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand"><a class="brand" href="index.html" aria-label="Hương Vị Ba Miền — về trang chủ"><span class="brand-main">HƯƠNG VỊ</span><span class="brand-sub">BA MIỀN</span></a><p>Một góc đọc chậm về món ăn, con người và những miền đất Việt.</p></div>
+      <div class="footer-column"><h2>Khám phá</h2><nav aria-label="Sơ đồ trang trong chân trang"><a href="index.html">Trang chủ</a><a href="about.html">Về nhóm</a><a href="detail.html">Chuyên đề</a><a href="shop.html">Đặc sản &amp; Tour</a><a href="contact.html">Liên hệ</a></nav></div>
+      <div class="footer-column"><h2>Đi theo hương vị</h2><nav aria-label="Liên kết theo vùng miền"><a href="shop.html?region=bac">Miền Bắc</a><a href="shop.html?region=trung">Miền Trung</a><a href="shop.html?region=nam">Miền Nam</a><a href="shop.html#food-tour">Food Tour</a></nav></div>
+      <div class="footer-column"><h2>Kết nối</h2><p>Muốn hỏi thêm về một đặc sản hay gửi lời nhắn cho nhóm?</p><a class="footer-contact-link" href="contact.html">Gửi lời nhắn</a><button class="back-to-top" type="button" data-back-to-top>Về đầu trang</button></div>
+    </div>
+    <div class="container footer-bottom"><small>© 2026 Hương Vị Ba Miền. Đồ án Thiết kế Web Cơ bản.</small><span>Thực hiện bởi nhóm 5 sinh viên.</span></div>
+  </footer>
+</body>
+</html>

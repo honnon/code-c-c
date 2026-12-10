@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Đọc những câu chuyện phía sau phở Hà Nội, bún bò Huế và cơm tấm Sài Gòn, cùng podcast và phim ngắn về ẩm thực Việt.">
+  <title>Chuyên đề ẩm thực | Hương Vị Ba Miền</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body data-page="detail">
+  <a class="skip-link" href="#main-content">Bỏ qua điều hướng</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Hương Vị Ba Miền — về trang chủ"><span class="brand-main">HƯƠNG VỊ</span><span class="brand-sub">BA MIỀN</span></a>
+      <button class="menu-toggle" type="button" aria-label="Mở menu điều hướng" aria-controls="site-nav" aria-expanded="false"><span></span><span></span><span></span></button>
+      <nav class="site-nav" id="site-nav" aria-label="Điều hướng chính">
+        <a href="index.html" data-nav-page="home">Trang chủ</a>
+        <a href="about.html" data-nav-page="about">Về nhóm</a>
+        <a href="detail.html" data-nav-page="detail" class="active" aria-current="page">Chuyên đề</a>
+        <a href="shop.html" data-nav-page="shop">Đặc sản &amp; Tour</a>
+        <a href="contact.html" data-nav-page="contact">Liên hệ</a>
+      </nav>
+      <button class="cart-trigger" type="button" data-cart-toggle aria-label="Mở giỏ quà"><span class="cart-trigger-label">Giỏ quà</span><span class="cart-count" data-cart-count aria-hidden="true">0</span></button>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Đường dẫn trang">
+        <a href="index.html">Trang chủ</a><span aria-hidden="true">/</span><span aria-current="page">Chuyên đề</span>
+      </nav>
+    </div>
+
+    <section class="article-masthead container" aria-labelledby="detail-title">
+      <p class="eyebrow">CHUYÊN ĐỀ · MÓN ĂN KỂ CHUYỆN</p>
+      <h1 id="detail-title">Ba bữa ăn, ba miền ký ức</h1>
+      <p class="article-deck">Từ nồi nước dùng trong một căn bếp Hà Nội, tô bún cay nồng xứ Huế đến đĩa cơm tấm của nhịp sống phương Nam: mỗi món ăn mở ra một cách hiểu khác về nơi chốn và con người.</p>
+      <div class="article-meta"><span>Hương Vị Ba Miền biên tập</span><span>·</span><span>Chuyên đề ẩm thực Việt</span></div>
+    </section>
+
+    <section class="story-switcher container" aria-label="Chọn bài viết đặc sản">
+      <div class="story-switcher-heading">
+        <p class="eyebrow">ĐỌC THEO MIỀN</p>
+        <p>Chọn một câu chuyện để khám phá</p>
+      </div>
+      <div class="story-tabs" role="tablist" aria-label="Ba bài viết đặc sản">
+        <button id="tab-pho" class="story-tab active" type="button" role="tab" aria-selected="true" aria-controls="panel-pho" data-story-tab="pho"><span class="story-tab-region">MIỀN BẮC</span><span>Phở bò Hà Nội</span></button>
+        <button id="tab-bun-bo" class="story-tab" type="button" role="tab" aria-selected="false" aria-controls="panel-bun-bo" tabindex="-1" data-story-tab="bun-bo"><span class="story-tab-region">MIỀN TRUNG</span><span>Bún bò Huế</span></button>
+        <button id="tab-com-tam" class="story-tab" type="button" role="tab" aria-selected="false" aria-controls="panel-com-tam" tabindex="-1" data-story-tab="com-tam"><span class="story-tab-region">MIỀN NAM</span><span>Cơm tấm Sài Gòn</span></button>
+      </div>
+    </section>
+
+    <article class="story-panel" id="panel-pho" role="tabpanel" aria-labelledby="tab-pho" data-story-panel="pho">
+      <div class="container">
+        <figure class="article-figure article-figure-wide">
+          <img src="assets/images/pho-bo.jpg" alt="Tô phở bò với bánh phở, thịt bò và rau thơm" loading="eager">
+          <figcaption>Phở bò Hà Nội — một bữa ăn mở đầu ngày mới bằng mùi thơm của nước dùng và rau gia vị.</figcaption>
+        </figure>
+        <div class="article-layout grid-12">
+          <aside class="article-aside" aria-label="Thông tin nhanh về món ăn">
+            <p class="eyebrow">HỒ SƠ MÓN ĂN</p>
+            <dl>
+              <div><dt>Vùng</dt><dd>Miền Bắc</dd></div>
+              <div><dt>Địa danh</dt><dd>Hà Nội</dd></div>
+              <div><dt>Thưởng thức</dt><dd>Buổi sáng hoặc bất kỳ lúc nào trong ngày</dd></div>
+            </dl>
+            <a class="text-link" href="shop.html?region=bac">Khám phá đặc sản miền Bắc</a>
+          </aside>
+          <div class="article-body">
+            <p class="article-lead drop-cap">Có những món ăn nhận ra bằng mắt, có những món nhận ra ngay khi hương thơm vừa chạm tới ngõ. Phở thuộc về vế sau. Một tô phở ngon thường bắt đầu từ nước dùng trong, ấm và đủ sâu để người ăn muốn nếm thêm một thìa trước khi chạm đũa.</p>
+            <p>Bánh phở mềm, lát thịt bò và hành lá cùng tạo thành một nhịp cân bằng. Người ăn tự hoàn thiện tô phở của mình bằng rau thơm, tiêu, chanh hoặc tương, tùy thói quen. Vì thế, mỗi tô phở giống một cuộc trò chuyện nhỏ giữa người nấu và người thưởng thức.</p>
+            <h2>Điều làm nên một tô phở</h2>
+            <p>Phở không cần nhiều thành phần để gây ấn tượng. Sự chăm chút nằm ở cách ninh nước dùng, độ mềm của bánh phở và khoảnh khắc thịt được đặt vào tô vừa đủ nóng. Những chi tiết ấy khiến món ăn tưởng quen lại luôn có điều để nhớ.</p>
+            <ul class="ingredient-list" aria-label="Thành phần tiêu biểu của phở bò">
+              <li>Bánh phở mềm</li>
+              <li>Thịt bò</li>
+              <li>Nước dùng ninh từ xương và gia vị</li>
+              <li>Hành, rau thơm và gia vị ăn kèm</li>
+            </ul>
+            <blockquote class="pull-quote"><p>“Một bữa ăn đáng nhớ thường bắt đầu từ sự tỉ mỉ dành cho những điều rất nhỏ.”</p><cite>Ghi chép của nhóm biên tập</cite></blockquote>
+            <h2>Thưởng thức chậm lại</h2>
+            <p>Hãy thử nước dùng trước, rồi mới thêm gia vị. Quan sát cách sợi bánh phở giữ nước, cách rau thơm đổi mùi vị ở từng thìa. Ăn chậm hơn một chút, ta hiểu vì sao một món ăn giản dị có thể trở thành ký ức chung của nhiều thế hệ.</p>
+          </div>
+        </div>
+      </div>
+
+      <section class="media-feature" aria-labelledby="media-feature-title">
+        <div class="container media-feature-inner grid-12">
+          <div class="media-feature-intro">
+            <p class="eyebrow">NGHE &amp; XEM</p>
+            <h2 id="media-feature-title">Đằng sau một tô phở</h2>
+            <p>Nghe riêng lời thuyết minh hoặc xem hành trình của một tô phở trong video do nhóm cung cấp. Các mốc thời gian đưa bạn đến phần mình quan tâm.</p>
+          </div>
+          <div class="media-feature-content">
+            <div class="audio-feature">
+              <div class="media-heading"><div><p class="eyebrow">THUYẾT MINH AI</p><h3>Phở và nhịp sáng Hà Nội</h3></div><span class="media-format">AUDIO</span></div>
+              <audio id="story-audio" controls preload="metadata">
+                <source src="assets/media/pho-bo-voiceover.mp3" type="audio/mpeg">
+                Trình duyệt của bạn không hỗ trợ phát âm thanh. <a href="assets/media/pho-bo-voiceover.mp3">Mở tệp thuyết minh</a>.
+              </audio>
+              <div class="media-speed" role="group" aria-label="Tốc độ phát podcast">
+                <span>Tốc độ phát</span>
+                <button type="button" class="active" data-audio-speed="1" aria-pressed="true">1×</button>
+                <button type="button" data-audio-speed="1.25" aria-pressed="false">1,25×</button>
+                <button type="button" data-audio-speed="1.5" aria-pressed="false">1,5×</button>
+              </div>
+              <div class="media-chapters"><p class="eyebrow">CHUYỂN ĐẾN ĐOẠN</p><div class="chapter-list">
+                <button type="button" data-audio-chapter="0">00:00 · Buổi sáng Hà Nội</button>
+                <button type="button" data-audio-chapter="19">00:19 · Bánh phở và rau thơm</button>
+                <button type="button" data-audio-chapter="30">00:30 · Sự kiên nhẫn của người nấu</button>
+                <button type="button" data-audio-chapter="38">00:38 · Hương vị trên bàn ăn</button>
+              </div></div>
+            </div>
+            <div class="video-feature video-feature--portrait">
+              <div class="media-heading"><div><p class="eyebrow">VIDEO THỰC TẾ</p><h3>Phở bò từ bếp đến bàn</h3></div><span class="media-format">VIDEO</span></div>
+              <video id="story-video" controls playsinline preload="metadata" poster="assets/images/pho-bo-poster.jpg">
+                <source src="assets/media/pho-bo-thuyet-minh.mp4" type="video/mp4">
+                <track kind="subtitles" src="assets/media/pho-bo-voiceover.vtt" srclang="vi" label="Lời thuyết minh tiếng Việt">
+                Trình duyệt của bạn không hỗ trợ phát video. <a href="assets/media/pho-bo-thuyet-minh.mp4">Mở tệp video</a>.
+              </video>
+              <div class="media-chapters"><p class="eyebrow">CHUYỂN ĐẾN CẢNH</p><div class="chapter-list">
+                <button type="button" data-video-chapter="0">00:00 · Mở đầu</button>
+                <button type="button" data-video-chapter="20">00:20 · Chuẩn bị</button>
+                <button type="button" data-video-chapter="40">00:40 · Lên món</button>
+              </div></div>
+              <p class="media-credit">Video: tư liệu do nhóm cung cấp. Thuyết minh tiếng Việt: giọng đọc AI từ kịch bản biên tập cho đồ án.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <div class="container article-next"><p class="eyebrow">ĐỌC TIẾP</p><p>Từ miền Bắc, câu chuyện tiếp tục với hương vị xứ Huế.</p><button type="button" data-story-tab="bun-bo" class="text-link story-next-link">Đọc về bún bò Huế</button></div>
+    </article>
+
+    <article class="story-panel" id="panel-bun-bo" role="tabpanel" aria-labelledby="tab-bun-bo" data-story-panel="bun-bo" hidden>
+      <div class="container">
+        <figure class="article-figure article-figure-wide"><img src="assets/images/bun-bo-hue.jpg" alt="Tô bún bò Huế với sợi bún, thịt, rau và nước dùng" loading="lazy"><figcaption>Bún bò Huế — hương thơm nồng ấm và sắc màu của một bữa ăn miền Trung.</figcaption></figure>
+        <div class="article-layout grid-12">
+          <aside class="article-aside" aria-label="Thông tin nhanh về món ăn"><p class="eyebrow">HỒ SƠ MÓN ĂN</p><dl><div><dt>Vùng</dt><dd>Miền Trung</dd></div><div><dt>Địa danh</dt><dd>Huế</dd></div><div><dt>Thưởng thức</dt><dd>Một bữa ăn đầy đặn, nóng hổi</dd></div></dl><a class="text-link" href="shop.html?region=trung">Khám phá đặc sản miền Trung</a></aside>
+          <div class="article-body">
+            <p class="article-lead drop-cap">Nếu phở đưa người ta đến với sự trong trẻo của nước dùng, bún bò Huế lại mở đầu bằng một hương thơm đậm và ấm. Tô bún có sắc đỏ dịu, sợi bún tròn và nhiều lớp nguyên liệu; mỗi phần hòa vào nhau mà vẫn giữ được tiếng nói riêng.</p>
+            <p>Từ vị sả đến chút cay của ớt, bún bò Huế gợi ra sự hào phóng trong cách nêm nếm. Rau sống bên cạnh tô bún không chỉ thêm màu xanh mà còn làm hương vị trở nên tươi hơn qua từng lần gắp.</p>
+            <h2>Một bản hòa âm nhiều tầng</h2>
+            <p>Điểm thú vị của món ăn nằm ở độ chuyển: thìa đầu tiên đậm đà, sau đó là sợi bún mềm, rồi đến rau và gia vị theo lựa chọn của mỗi người. Món ăn cho phép người thưởng thức tham gia hoàn thiện trải nghiệm của chính mình.</p>
+            <ul class="ingredient-list" aria-label="Thành phần tiêu biểu của bún bò Huế"><li>Sợi bún tròn</li><li>Thịt bò và các thành phần ăn kèm</li><li>Nước dùng có sả và gia vị</li><li>Rau sống, chanh và ớt</li></ul>
+            <blockquote class="pull-quote"><p>“Có những hương vị chỉ cần một lần gặp là nhớ được cả vùng đất.”</p><cite>Ghi chép của nhóm biên tập</cite></blockquote>
+            <h2>Ăn bằng cả giác quan</h2>
+            <p>Nhìn màu nước dùng, nghe tiếng bún chạm thành tô, cảm nhận mùi sả lan lên khi món ăn còn nóng. Bún bò Huế không cần một câu chuyện dài để gây ấn tượng; chính cách các giác quan gặp nhau đã kể thay.</p>
+          </div>
+        </div>
+      </div>
+      <section class="media-feature" aria-labelledby="bun-media-title">
+        <div class="container media-feature-inner grid-12">
+          <div class="media-feature-intro">
+            <p class="eyebrow">NGHE &amp; XEM</p>
+            <h2 id="bun-media-title">Một tô bún bò Huế</h2>
+            <p>Nghe lời dẫn về hương vị xứ Huế hoặc xem video từ khâu chuẩn bị đến khi món ăn lên bàn.</p>
+          </div>
+          <div class="media-feature-content">
+            <div class="audio-feature">
+              <div class="media-heading"><div><p class="eyebrow">THUYẾT MINH AI</p><h3>Sả, rau và nước dùng đậm đà</h3></div><span class="media-format">AUDIO</span></div>
+              <audio id="bun-story-audio" controls preload="metadata">
+                <source src="assets/media/bun-bo-hue-voiceover.mp3" type="audio/mpeg">
+                Trình duyệt của bạn không hỗ trợ phát âm thanh. <a href="assets/media/bun-bo-hue-voiceover.mp3">Mở tệp thuyết minh</a>.
+              </audio>
+              <div class="media-speed" role="group" aria-label="Tốc độ phát thuyết minh bún bò Huế">
+                <span>Tốc độ phát</span>
+                <button type="button" class="active" data-audio-speed="1" aria-pressed="true">1×</button>
+                <button type="button" data-audio-speed="1.25" aria-pressed="false">1,25×</button>
+                <button type="button" data-audio-speed="1.5" aria-pressed="false">1,5×</button>
+              </div>
+              <div class="media-chapters"><p class="eyebrow">CHUYỂN ĐẾN ĐOẠN</p><div class="chapter-list">
+                <button type="button" data-audio-chapter="0">00:00 · Mùi sả và nước dùng</button>
+                <button type="button" data-audio-chapter="19">00:19 · Các tầng nguyên liệu</button>
+                <button type="button" data-audio-chapter="38">00:38 · Thưởng thức khi còn nóng</button>
+              </div></div>
+            </div>
+            <div class="video-feature">
+              <div class="media-heading"><div><p class="eyebrow">VIDEO THỰC TẾ</p><h3>Từ bếp Huế đến tô bún</h3></div><span class="media-format">VIDEO</span></div>
+              <video id="bun-story-video" controls playsinline preload="metadata" poster="assets/images/bun-bo-hue-video-poster.jpg">
+                <source src="assets/media/bun-bo-hue-thuyet-minh.mp4" type="video/mp4">
+                <track kind="subtitles" src="assets/media/bun-bo-hue-voiceover.vtt" srclang="vi" label="Lời thuyết minh tiếng Việt">
+                Trình duyệt của bạn không hỗ trợ phát video. <a href="assets/media/bun-bo-hue-thuyet-minh.mp4">Mở tệp video</a>.
+              </video>
+              <div class="media-chapters"><p class="eyebrow">CHUYỂN ĐẾN CẢNH</p><div class="chapter-list">
+                <button type="button" data-video-chapter="0">00:00 · Mở đầu</button>
+                <button type="button" data-video-chapter="20">00:20 · Chuẩn bị</button>
+                <button type="button" data-video-chapter="45">00:45 · Thành phẩm</button>
+              </div></div>
+              <p class="media-credit">Video: tư liệu do nhóm cung cấp. Thuyết minh tiếng Việt: giọng đọc AI từ kịch bản biên tập cho đồ án.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <div class="container article-next"><p class="eyebrow">ĐỌC TIẾP</p><p>Rời miền Trung, ta đến với một bữa ăn quen thuộc của phương Nam.</p><button type="button" data-story-tab="com-tam" class="text-link story-next-link">Đọc về cơm tấm Sài Gòn</button></div>
+    </article>
+
+    <article class="story-panel" id="panel-com-tam" role="tabpanel" aria-labelledby="tab-com-tam" data-story-panel="com-tam" hidden>
+      <div class="container">
+        <figure class="article-figure article-figure-wide"><img src="assets/images/com-tam.jpg" alt="Đĩa cơm tấm với sườn nướng, trứng và rau ăn kèm" loading="lazy"><figcaption>Cơm tấm Sài Gòn — một đĩa cơm giản dị, nhiều màu sắc và đầy nhịp sống.</figcaption></figure>
+        <div class="article-layout grid-12">
+          <aside class="article-aside" aria-label="Thông tin nhanh về món ăn"><p class="eyebrow">HỒ SƠ MÓN ĂN</p><dl><div><dt>Vùng</dt><dd>Miền Nam</dd></div><div><dt>Địa danh</dt><dd>Sài Gòn</dd></div><div><dt>Thưởng thức</dt><dd>Buổi sáng, trưa hoặc tối</dd></div></dl><a class="text-link" href="shop.html?region=nam">Khám phá đặc sản miền Nam</a></aside>
+          <div class="article-body">
+            <p class="article-lead drop-cap">Cơm tấm là lời nhắc rằng điều ngon không nhất thiết bắt đầu từ nguyên liệu cầu kỳ. Những hạt gạo tấm nhỏ, mềm và rời đi cùng sườn nướng, trứng, đồ chua, rau và nước mắm tạo nên một đĩa cơm có nhiều sắc độ.</p>
+            <p>Mỗi thành phần có vai trò rõ ràng: mùi khói của thịt nướng, vị tươi của rau, chút chua để làm dịu độ đậm và phần nước mắm nối mọi thứ lại. Món ăn giản dị nhưng không đơn điệu.</p>
+            <h2>Bữa cơm của nhịp sống đô thị</h2>
+            <p>Cơm tấm xuất hiện ở nhiều thời điểm trong ngày. Một phần vì tiện, một phần vì dễ biến đổi theo khẩu vị: thêm trứng, đổi phần thịt, thêm đồ chua hoặc ăn với nhiều nước mắm hơn. Sự linh hoạt ấy khiến món ăn gần gũi với rất nhiều người.</p>
+            <ul class="ingredient-list" aria-label="Thành phần tiêu biểu của cơm tấm"><li>Gạo tấm</li><li>Sườn nướng hoặc món mặn ăn kèm</li><li>Trứng, rau và đồ chua</li><li>Nước mắm pha</li></ul>
+            <blockquote class="pull-quote"><p>“Một đĩa cơm có thể gói cả nhịp sống của một thành phố.”</p><cite>Ghi chép của nhóm biên tập</cite></blockquote>
+            <h2>Thưởng thức theo cách của mình</h2>
+            <p>Có người chan nước mắm từ đầu, có người chấm từng miếng sườn. Có người trộn tất cả, có người giữ từng phần riêng. Những cách ăn khác nhau làm nên một bữa cơm rất riêng dù cùng chung một tên gọi.</p>
+          </div>
+        </div>
+      </div>
+      <section class="media-feature" aria-labelledby="com-media-title">
+        <div class="container media-feature-inner grid-12">
+          <div class="media-feature-intro">
+            <p class="eyebrow">NGHE &amp; XEM</p>
+            <h2 id="com-media-title">Nhịp phố và đĩa cơm tấm</h2>
+            <p>Nghe câu chuyện về bữa cơm quen thuộc hoặc xem những cảnh quay ẩm thực Sài Gòn do nhóm cung cấp.</p>
+          </div>
+          <div class="media-feature-content">
+            <div class="audio-feature">
+              <div class="media-heading"><div><p class="eyebrow">THUYẾT MINH AI</p><h3>Bữa cơm trong nhịp sống Sài Gòn</h3></div><span class="media-format">AUDIO</span></div>
+              <audio id="com-story-audio" controls preload="metadata">
+                <source src="assets/media/com-tam-voiceover.mp3" type="audio/mpeg">
+                Trình duyệt của bạn không hỗ trợ phát âm thanh. <a href="assets/media/com-tam-voiceover.mp3">Mở tệp thuyết minh</a>.
+              </audio>
+              <div class="media-speed" role="group" aria-label="Tốc độ phát thuyết minh cơm tấm">
+                <span>Tốc độ phát</span>
+                <button type="button" class="active" data-audio-speed="1" aria-pressed="true">1×</button>
+                <button type="button" data-audio-speed="1.25" aria-pressed="false">1,25×</button>
+                <button type="button" data-audio-speed="1.5" aria-pressed="false">1,5×</button>
+              </div>
+              <div class="media-chapters"><p class="eyebrow">CHUYỂN ĐẾN ĐOẠN</p><div class="chapter-list">
+                <button type="button" data-audio-chapter="0">00:00 · Hạt gạo và sườn nướng</button>
+                <button type="button" data-audio-chapter="10">00:10 · Nước mắm và nhịp phố</button>
+                <button type="button" data-audio-chapter="20">00:20 · Một món ăn gần gũi</button>
+              </div></div>
+            </div>
+            <div class="video-feature video-feature--portrait">
+              <div class="media-heading"><div><p class="eyebrow">VIDEO THỰC TẾ</p><h3>Cơm tấm giữa Sài Gòn</h3></div><span class="media-format">VIDEO</span></div>
+              <video id="com-story-video" controls playsinline preload="metadata" poster="assets/images/com-tam-video-poster.jpg">
+                <source src="assets/media/com-tam-thuyet-minh.mp4" type="video/mp4">
+                <track kind="subtitles" src="assets/media/com-tam-voiceover.vtt" srclang="vi" label="Lời thuyết minh tiếng Việt">
+                Trình duyệt của bạn không hỗ trợ phát video. <a href="assets/media/com-tam-thuyet-minh.mp4">Mở tệp video</a>.
+              </video>
+              <div class="media-chapters"><p class="eyebrow">CHUYỂN ĐẾN CẢNH</p><div class="chapter-list">
+                <button type="button" data-video-chapter="0">00:00 · Mở đầu</button>
+                <button type="button" data-video-chapter="10">00:10 · Quầy cơm</button>
+                <button type="button" data-video-chapter="20">00:20 · Thành phẩm</button>
+              </div></div>
+              <p class="media-credit">Video: tư liệu do nhóm cung cấp. Thuyết minh tiếng Việt: giọng đọc AI từ kịch bản biên tập cho đồ án.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <div class="container article-next"><p class="eyebrow">TIẾP TỤC HÀNH TRÌNH</p><p>Khám phá thêm những thức quà ba miền có thể mang về làm quà tặng.</p><a class="text-link" href="shop.html">Ghé cửa hàng đặc sản</a></div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand"><a class="brand" href="index.html" aria-label="Hương Vị Ba Miền — về trang chủ"><span class="brand-main">HƯƠNG VỊ</span><span class="brand-sub">BA MIỀN</span></a><p>Một góc đọc chậm về món ăn, con người và những miền đất Việt.</p></div>
+      <div class="footer-column"><h2>Khám phá</h2><nav aria-label="Sơ đồ trang trong chân trang"><a href="index.html">Trang chủ</a><a href="about.html">Về nhóm</a><a href="detail.html">Chuyên đề</a><a href="shop.html">Đặc sản &amp; Tour</a><a href="contact.html">Liên hệ</a></nav></div>
+      <div class="footer-column"><h2>Đi theo hương vị</h2><nav aria-label="Liên kết theo vùng miền"><a href="shop.html?region=bac">Miền Bắc</a><a href="shop.html?region=trung">Miền Trung</a><a href="shop.html?region=nam">Miền Nam</a><a href="shop.html#food-tour">Food Tour</a></nav></div>
+      <div class="footer-column"><h2>Kết nối</h2><p>Muốn hỏi thêm về một đặc sản hay gửi lời nhắn cho nhóm?</p><a class="footer-contact-link" href="contact.html">Gửi lời nhắn</a><button class="back-to-top" type="button" data-back-to-top>Về đầu trang</button></div>
+    </div>
+    <div class="container footer-bottom"><small>© 2026 Hương Vị Ba Miền. Đồ án Thiết kế Web Cơ bản.</small><span>Thực hiện bởi nhóm 5 sinh viên.</span></div>
+  </footer>
+</body>
+</html>

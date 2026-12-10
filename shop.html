@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Khám phá sáu đặc sản chọn lọc của ba miền Việt Nam, các gói quà biếu và lịch trình trải nghiệm ẩm thực trong ngày.">
+  <meta name="theme-color" content="#FAF7F2">
+  <title>Cửa hàng đặc sản & Food Tour | Hương Vị Ba Miền</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body data-page="shop" class="page-shop">
+  <a class="skip-link" href="#main-content">Bỏ qua điều hướng</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Hương Vị Ba Miền — về trang chủ"><span class="brand-main">HƯƠNG VỊ</span><span class="brand-sub">BA MIỀN</span></a>
+      <button class="menu-toggle" type="button" aria-label="Mở menu điều hướng" aria-controls="site-nav" aria-expanded="false"><span></span><span></span><span></span></button>
+      <nav class="site-nav" id="site-nav" aria-label="Điều hướng chính">
+        <a href="index.html" data-nav-page="home">Trang chủ</a>
+        <a href="about.html" data-nav-page="about">Về nhóm</a>
+        <a href="detail.html" data-nav-page="detail">Chuyên đề</a>
+        <a href="shop.html" data-nav-page="shop" class="active" aria-current="page">Đặc sản &amp; Tour</a>
+        <a href="contact.html" data-nav-page="contact">Liên hệ</a>
+      </nav>
+      <button class="cart-trigger" type="button" data-cart-toggle aria-label="Mở giỏ quà"><span class="cart-trigger-label">Giỏ quà</span><span class="cart-count" data-cart-count aria-hidden="true">0</span></button>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Đường dẫn trang"><a href="index.html">Trang chủ</a><span aria-hidden="true">/</span><span aria-current="page">Đặc sản & Tour</span></nav>
+    </div>
+
+    <section class="page-intro shop-intro container" aria-labelledby="shop-heading">
+      <div class="grid-12">
+        <div class="shop-intro__copy">
+          <p class="eyebrow">Cửa hàng tuyển chọn · 03 miền</p>
+          <h1 id="shop-heading">Những thức quà mang theo một miền nhớ.</h1>
+        </div>
+        <div class="shop-intro__aside">
+          <p>Sáu đặc sản được chọn bởi hương vị, câu chuyện và khả năng trở thành món quà gần gũi. Chọn từng món, ghép thành giỏ quà, hoặc dành một ngày để khám phá ẩm thực bằng mọi giác quan.</p>
+          <p class="fine-print">Giá và lịch trình trên trang là dữ liệu minh họa cho đồ án.</p>
+        </div>
+      </div>
+    </section>
+
+    <nav class="section-nav container" aria-label="Điều hướng trong trang cửa hàng">
+      <a href="#catalog">Danh mục đặc sản</a>
+      <a href="#combos">Combo quà biếu</a>
+      <a href="#food-tour">Food Tour trong ngày</a>
+    </nav>
+
+    <section class="catalog-section section-space" id="catalog" aria-labelledby="catalog-heading">
+      <div class="container">
+        <div class="section-heading section-heading--split">
+          <div><p class="eyebrow">01 / Danh mục</p><h2 id="catalog-heading">Sáu hương vị, ba miền đất</h2></div>
+          <p>Mỗi sản phẩm có câu chuyện riêng. Bộ lọc giúp bạn chọn một miền để bắt đầu.</p>
+        </div>
+
+        <div class="filter-toolbar" role="group" aria-label="Lọc đặc sản theo vùng miền">
+          <button type="button" class="filter-button is-active" data-filter="all" aria-pressed="true">Tất cả</button>
+          <button type="button" class="filter-button" data-filter="bac" aria-pressed="false">Miền Bắc</button>
+          <button type="button" class="filter-button" data-filter="trung" aria-pressed="false">Miền Trung</button>
+          <button type="button" class="filter-button" data-filter="nam" aria-pressed="false">Miền Nam</button>
+          <span class="filter-count" data-filter-count aria-live="polite">Hiển thị 6 đặc sản</span>
+        </div>
+
+        <div class="product-grid" id="product-grid">
+          <article class="product-card" data-product-id="cha-com-lang-vong" data-region="bac" data-product-name="Chả cốm Làng Vòng" data-price="125000" data-product-unit="Gói 250 g" data-product-origin="Làng Vòng, Hà Nội" data-product-description="Hương cốm non quyện trong miếng chả đậm vị; nên giữ lạnh và dùng theo hướng dẫn trên bao bì.">
+            <div class="product-card__image"><img src="assets/images/cha-com-lang-vong.jpg" alt="Chả cốm Làng Vòng bày trên đĩa" loading="lazy"><span class="product-card__index">01 / Bắc</span></div>
+            <div class="product-card__body"><p class="product-card__origin">Làng Vòng · Hà Nội</p><h3>Chả cốm Làng Vòng</h3><p>Mùi cốm non gặp vị mặn mà của bữa cơm Bắc.</p><div class="product-card__meta"><span>Gói 250 g</span><strong>125.000 ₫</strong></div><div class="product-card__actions"><button type="button" class="text-button" data-quick-view="cha-com-lang-vong">Xem nhanh</button><button type="button" class="button button--small" data-add-to-cart="cha-com-lang-vong">Thêm vào giỏ</button></div></div>
+          </article>
+
+          <article class="product-card" data-product-id="tra-sen-tay-ho" data-region="bac" data-product-name="Trà sen Tây Hồ" data-price="168000" data-product-unit="Hộp 100 g" data-product-origin="Tây Hồ, Hà Nội" data-product-description="Trà mang hương sen nhẹ, hợp với những buổi thưởng trà chậm rãi; bảo quản kín và khô ráo.">
+            <div class="product-card__image"><img src="assets/images/tra-sen-tay-ho.jpg" alt="Trà sen Tây Hồ trong chén gốm" loading="lazy"><span class="product-card__index">02 / Bắc</span></div>
+            <div class="product-card__body"><p class="product-card__origin">Tây Hồ · Hà Nội</p><h3>Trà sen Tây Hồ</h3><p>Chén trà thơm dịu để câu chuyện được dài thêm.</p><div class="product-card__meta"><span>Hộp 100 g</span><strong>168.000 ₫</strong></div><div class="product-card__actions"><button type="button" class="text-button" data-quick-view="tra-sen-tay-ho">Xem nhanh</button><button type="button" class="button button--small" data-add-to-cart="tra-sen-tay-ho">Thêm vào giỏ</button></div></div>
+          </article>
+
+          <article class="product-card" data-product-id="me-xung-thien-huong" data-region="trung" data-product-name="Mè xửng Thiên Hương" data-price="85000" data-product-unit="Hộp 300 g" data-product-origin="Huế" data-product-description="Mè rang và mạch nha tạo nên thức kẹo dẻo thơm, thường được chọn làm quà từ Huế; bảo quản nơi khô mát.">
+            <div class="product-card__image"><img src="assets/images/me-xung-hue.jpg" alt="Những miếng mè xửng Huế phủ hạt mè" loading="lazy"><span class="product-card__index">03 / Trung</span></div>
+            <div class="product-card__body"><p class="product-card__origin">Huế</p><h3>Mè xửng Thiên Hương</h3><p>Vị ngọt vừa đủ cho một khoảng nghỉ bên tách trà.</p><div class="product-card__meta"><span>Hộp 300 g</span><strong>85.000 ₫</strong></div><div class="product-card__actions"><button type="button" class="text-button" data-quick-view="me-xung-thien-huong">Xem nhanh</button><button type="button" class="button button--small" data-add-to-cart="me-xung-thien-huong">Thêm vào giỏ</button></div></div>
+          </article>
+
+          <article class="product-card" data-product-id="tom-chua-hue" data-region="trung" data-product-name="Tôm chua Huế" data-price="115000" data-product-unit="Hũ 250 g" data-product-origin="Huế" data-product-description="Vị chua, mặn, ngọt đậm đà của miền Trung; cần dùng và bảo quản theo nhãn sản phẩm.">
+            <div class="product-card__image"><img src="assets/images/tom-chua-hue.jpg" alt="Hũ tôm chua Huế đỏ óng" loading="lazy"><span class="product-card__index">04 / Trung</span></div>
+            <div class="product-card__body"><p class="product-card__origin">Huế</p><h3>Tôm chua Huế</h3><p>Một chút chua cay làm bữa cơm thêm đậm đà.</p><div class="product-card__meta"><span>Hũ 250 g</span><strong>115.000 ₫</strong></div><div class="product-card__actions"><button type="button" class="text-button" data-quick-view="tom-chua-hue">Xem nhanh</button><button type="button" class="button button--small" data-add-to-cart="tom-chua-hue">Thêm vào giỏ</button></div></div>
+          </article>
+
+          <article class="product-card" data-product-id="banh-pia-soc-trang" data-region="nam" data-product-name="Bánh pía Sóc Trăng" data-price="99000" data-product-unit="Hộp 4 bánh" data-product-origin="Sóc Trăng" data-product-description="Bánh nhiều lớp với nhân đậu xanh, trứng muối và hương sầu riêng; bảo quản theo hướng dẫn trên hộp.">
+            <div class="product-card__image"><img src="assets/images/banh-pia-soc-trang.jpg" alt="Bánh pía Sóc Trăng cắt đôi thấy lớp nhân" loading="lazy"><span class="product-card__index">05 / Nam</span></div>
+            <div class="product-card__body"><p class="product-card__origin">Sóc Trăng</p><h3>Bánh pía Sóc Trăng</h3><p>Lớp vỏ mỏng ôm nhân bánh béo bùi.</p><div class="product-card__meta"><span>Hộp 4 bánh</span><strong>99.000 ₫</strong></div><div class="product-card__actions"><button type="button" class="text-button" data-quick-view="banh-pia-soc-trang">Xem nhanh</button><button type="button" class="button button--small" data-add-to-cart="banh-pia-soc-trang">Thêm vào giỏ</button></div></div>
+          </article>
+
+          <article class="product-card" data-product-id="ca-phe-phin-buon-ma-thuot" data-region="trung" data-product-name="Cà phê phin Buôn Ma Thuột" data-price="155000" data-product-unit="Gói 250 g" data-product-origin="Buôn Ma Thuột, Đắk Lắk" data-product-description="Hạt cà phê rang xay cho cách pha phin quen thuộc; giữ kín bao bì để bảo toàn hương thơm.">
+            <div class="product-card__image"><img src="assets/images/ca-phe-buon-ma-thuot.jpg" alt="Cà phê phin đang nhỏ giọt" loading="lazy"><span class="product-card__index">06 / Tây Nguyên</span></div>
+            <div class="product-card__body"><p class="product-card__origin">Buôn Ma Thuột · Tây Nguyên</p><h3>Cà phê phin Buôn Ma Thuột</h3><p>Hương cà phê đậm sâu trong nhịp sống thường ngày.</p><div class="product-card__meta"><span>Gói 250 g</span><strong>155.000 ₫</strong></div><div class="product-card__actions"><button type="button" class="text-button" data-quick-view="ca-phe-phin-buon-ma-thuot">Xem nhanh</button><button type="button" class="button button--small" data-add-to-cart="ca-phe-phin-buon-ma-thuot">Thêm vào giỏ</button></div></div>
+          </article>
+        </div>
+        <p class="catalog-note">Trong bộ lọc ba miền của website, đặc sản Tây Nguyên được đặt cùng nhóm miền Trung.</p>
+        <p class="catalog-empty" data-filter-empty hidden>Chưa có đặc sản phù hợp với bộ lọc này. <button type="button" class="text-button" data-filter-reset>Xem tất cả</button></p>
+      </div>
+    </section>
+
+    <section class="combos-section section-space" id="combos" aria-labelledby="combos-heading">
+      <div class="container">
+        <div class="section-heading section-heading--split"><div><p class="eyebrow">02 / Quà biếu</p><h2 id="combos-heading">Một hộp quà, nhiều câu chuyện</h2></div><p>Ba gói quà được ghép từ danh mục bên trên. Chọn gói để chuyển thẳng tới form đăng ký.</p></div>
+        <div class="table-scroll" role="region" aria-label="Bảng giá combo quà biếu" tabindex="0">
+          <table class="combo-table">
+            <caption>Bảng giá combo quà biếu ba miền — giá minh họa</caption>
+            <thead><tr><th scope="col">Gói quà</th><th scope="col">Thành phần</th><th scope="col">Số lượng</th><th scope="col">Quy cách / trọng lượng</th><th scope="col">Giá bán</th><th scope="col">Đăng ký</th></tr></thead>
+            <tbody>
+              <tr><th scope="row"><span class="combo-code">HV-01</span><strong>Tinh Hoa Bắc Bộ</strong></th><td>Chả cốm Làng Vòng, Trà sen Tây Hồ</td><td>2 sản phẩm</td><td>250 g + 100 g</td><td class="price">279.000 ₫</td><td><a class="button button--small button--outline" href="contact.html?package=tinh-hoa-bac-bo">Đặt gói này</a></td></tr>
+              <tr><th scope="row"><span class="combo-code">HV-02</span><strong>Đậm Đà Miền Trung</strong></th><td>Mè xửng Thiên Hương, Tôm chua Huế</td><td>2 sản phẩm</td><td>300 g + 250 g</td><td class="price">189.000 ₫</td><td><a class="button button--small button--outline" href="contact.html?package=dam-da-mien-trung">Đặt gói này</a></td></tr>
+              <tr><th scope="row"><span class="combo-code">HV-03</span><strong>Hào Sảng Phương Nam</strong></th><td>Bánh pía Sóc Trăng, Cà phê phin Buôn Ma Thuột</td><td>2 sản phẩm</td><td>4 bánh + 250 g cà phê</td><td class="price">239.000 ₫</td><td><a class="button button--small button--outline" href="contact.html?package=hao-sang-phuong-nam">Đặt gói này</a></td></tr>
+            </tbody>
+            <tfoot><tr><td colspan="6">Giá và quy cách chỉ dùng để minh họa giao diện, chưa phải chào bán thực tế. Gói HV-03 ghép bánh pía miền Nam với cà phê Tây Nguyên.</td></tr></tfoot>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="tour-section section-space" id="food-tour" aria-labelledby="tour-heading">
+      <div class="container">
+        <div class="section-heading section-heading--split"><div><p class="eyebrow">03 / Trải nghiệm</p><h2 id="tour-heading">Một ngày đi qua những hương vị</h2></div><p>Lịch trình minh họa cho một ngày trải nghiệm ẩm thực. Chọn khung giờ bạn muốn tìm hiểu và gửi yêu cầu qua form đăng ký.</p></div>
+        <ol class="tour-timeline">
+          <li class="tour-stop"><div class="tour-stop__time"><time datetime="07:30">07:30</time><span>Buổi sáng</span></div><div class="tour-stop__content"><h3>Bắt đầu bằng bữa sáng</h3><p>Gặp nhau tại điểm hẹn, thưởng thức một món sáng quen thuộc và nghe câu chuyện mở đầu về ẩm thực Việt.</p><p class="tour-stop__place">Điểm hẹn minh họa: trung tâm thành phố</p></div><div class="tour-stop__action"><span class="tour-stop__fee">Chi phí minh họa: 180.000 ₫/khách</span><a class="text-link" href="contact.html?tour=0730">Đăng ký khung giờ 07:30</a></div></li>
+          <li class="tour-stop"><div class="tour-stop__time"><time datetime="10:00">10:00</time><span>Giữa buổi</span></div><div class="tour-stop__content"><h3>Chuyện trà và thức quà</h3><p>Thử một tách trà, khám phá những món quà nhỏ của ba miền và cách hương vị gắn với nơi chốn.</p><p class="tour-stop__place">Điểm hẹn minh họa: không gian trải nghiệm</p></div><div class="tour-stop__action"><span class="tour-stop__fee">Chi phí minh họa: 150.000 ₫/khách</span><a class="text-link" href="contact.html?tour=1000">Đăng ký khung giờ 10:00</a></div></li>
+          <li class="tour-stop"><div class="tour-stop__time"><time datetime="14:30">14:30</time><span>Buổi chiều</span></div><div class="tour-stop__content"><h3>Chạm tay vào nghề thủ công</h3><p>Quan sát cách chuẩn bị, gói ghém đặc sản và tự tạo một món quà mang về sau hành trình.</p><p class="tour-stop__place">Điểm hẹn minh họa: khu thực hành</p></div><div class="tour-stop__action"><span class="tour-stop__fee">Chi phí minh họa: 220.000 ₫/khách</span><a class="text-link" href="contact.html?tour=1430">Đăng ký khung giờ 14:30</a></div></li>
+          <li class="tour-stop"><div class="tour-stop__time"><time datetime="18:30">18:30</time><span>Buổi tối</span></div><div class="tour-stop__content"><h3>Nhịp sống phố ẩm thực</h3><p>Dạo quanh một tuyến phố ẩm thực và kết lại ngày trải nghiệm bằng những món ăn được chia sẻ cùng nhau.</p><p class="tour-stop__place">Điểm hẹn minh họa: phố ẩm thực</p></div><div class="tour-stop__action"><span class="tour-stop__fee">Chi phí minh họa: 290.000 ₫/khách</span><a class="text-link" href="contact.html?tour=1830">Đăng ký khung giờ 18:30</a></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="closing-cta section-space" aria-labelledby="shop-closing-heading"><div class="container grid-12"><p class="eyebrow">Lời mời tiếp theo</p><div><h2 id="shop-closing-heading">Một món quà bắt đầu bằng sự quan tâm.</h2><p>Chúng mình sẵn sàng nghe ý tưởng của bạn về một giỏ quà hay một hành trình khám phá.</p><a class="text-link" href="contact.html">Gửi lời nhắn cho nhóm</a></div></div></section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand"><a class="brand" href="index.html" aria-label="Hương Vị Ba Miền — về trang chủ"><span class="brand-main">HƯƠNG VỊ</span><span class="brand-sub">BA MIỀN</span></a><p>Một góc đọc chậm về món ăn, con người và những miền đất Việt.</p></div>
+      <div class="footer-column"><h2>Khám phá</h2><nav aria-label="Sơ đồ trang trong chân trang"><a href="index.html">Trang chủ</a><a href="about.html">Về nhóm</a><a href="detail.html">Chuyên đề</a><a href="shop.html">Đặc sản &amp; Tour</a><a href="contact.html">Liên hệ</a></nav></div>
+      <div class="footer-column"><h2>Đi theo hương vị</h2><nav aria-label="Liên kết theo vùng miền"><a href="shop.html?region=bac">Miền Bắc</a><a href="shop.html?region=trung">Miền Trung</a><a href="shop.html?region=nam">Miền Nam</a><a href="shop.html#food-tour">Food Tour</a></nav></div>
+      <div class="footer-column"><h2>Kết nối</h2><p>Muốn hỏi thêm về một đặc sản hay gửi lời nhắn cho nhóm?</p><a class="footer-contact-link" href="contact.html">Gửi lời nhắn</a><button class="back-to-top" type="button" data-back-to-top>Về đầu trang</button></div>
+    </div>
+    <div class="container footer-bottom"><small>© 2026 Hương Vị Ba Miền. Đồ án Thiết kế Web Cơ bản.</small><span>Thực hiện bởi nhóm 5 sinh viên.</span></div>
+  </footer>
+</body>
+</html>
