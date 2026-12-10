@@ -339,7 +339,7 @@ dialog::backdrop { background: rgba(30,27,24,.58); }
 .cart-drawer__footer .button { width: 100%; margin-top: 20px; }
 .cart-clear { margin-top: 15px; border: 0; border-bottom: 1px solid var(--clay); background: transparent; color: var(--clay); font-size: .74rem; }
 .cart-empty { padding: 35px 0; color: var(--muted); font-size: .86rem; }
-.ui-toast { position: fixed; z-index: 160; right: 22px; bottom: 22px; width: min(380px, calc(100vw - 44px)); padding: 16px 20px; border-left: 3px solid var(--leaf); background: var(--ink); color: white; box-shadow: 0 10px 30px rgba(30,27,24,.2); font-size: .82rem; opacity: 0; transform: translateY(12px); pointer-events: none; transition: opacity .2s, transform .2s; }
+.ui-toast { position: fixed; z-index: 119; right: 22px; bottom: 22px; width: min(380px, calc(100vw - 44px)); padding: 16px 20px; border-left: 3px solid var(--leaf); background: var(--ink); color: white; box-shadow: 0 10px 30px rgba(30,27,24,.2); font-size: .82rem; opacity: 0; transform: translateY(12px); pointer-events: none; transition: opacity .2s, transform .2s; }
 .ui-toast.is-visible { opacity: 1; transform: translateY(0); }
 .quick-view__meta { display: flex; gap: 12px; flex-wrap: wrap; color: var(--muted); font: 500 .72rem var(--mono); }
 .quick-view__price { display: block; margin-block: 18px; font: 600 1.05rem var(--mono); }
